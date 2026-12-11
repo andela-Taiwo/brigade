@@ -1,8 +1,27 @@
 # Plan
 
-Brigade is built in sessions, each with a clear success test. Later sessions build on
-earlier ones. The hard parts run first, on a small hand-written country; the national-scale
-generator comes once the engine is trusted.
+Brigade is built in sessions, each with a clear success test that ends at a screen: the
+engine work is not done until a control room user can see it and act on it. Later sessions
+build on earlier ones. The hard parts run on a small hand-written country first; the
+national-scale generator comes once the engine is trusted.
+
+## What exists now
+
+A working control room for a made-up country, with people signing in and acting within their
+role:
+
+| Area | Built |
+|---|---|
+| Sign-in | Server-side sessions, HTTP-only cookie, CSRF token on writes, argon2 passwords, lockout after five failures, sign-out everywhere on a role or password change |
+| Access | One permission matrix (`brigade.rbac`), plus region scope: dispatchers and commanders act only in their region |
+| Audit | Every change, with before and after, readable by coordinators and admins |
+| Country | Regions, zones, stations, travel times, vehicles, crews and call types, loaded from a validated file that reports every problem at once |
+| Incidents | Logged, engines assigned **by hand**, on scene, closed or cancelled; the server enforces one call per engine and region of service |
+| Mutual aid | Requested by a region, decided by the lending region or the coordinator (never the requester); a region always keeps one engine of the type back |
+| Insight | Live coverage map from the vehicle board, the Erlang calculator, a dashboard |
+| Screens | Dashboard, incidents, incident detail, vehicles, mutual aid, coverage, Erlang, stations, call types, users, audit log, account |
+
+None of that is the simulator. Everything below is.
 
 ## What keeps Brigade honest
 
@@ -21,15 +40,16 @@ has a test and a written reason.
 
 ## Sessions
 
-| # | Session | Success |
-|---|---|---|
-| 1 | Deterministic event engine on a toy country: simulated clock, event queue with stated tie-breaking, seeded incident arrivals, a full event log; a hand-written country of about a dozen stations and fifty zones with a fixed travel-time matrix | The same seed gives a byte-identical event log; changing the order events are inserted changes nothing; every tie-breaking rule has a test and a reason; time never goes backwards and every incident reaches an outcome |
-| 2 | Nearest-engine dispatch and an independent rule checker: vehicle types per call type, queued calls when nothing is free, a checker that validates every dispatch from the event log without importing the engine | Every rule has a test that breaks it and is caught; for a single station, waits match Erlang C and losses match Erlang B within stated tolerances. This is the baseline for everything after |
-| 3 | Cover-preserving dispatch and move-up: send a slightly further engine when the nearest would leave an area uncovered; move idle engines to fill gaps | On the toy country, move-up matches an exact optimiser; against the baseline on the same seeds, response-time percentiles and covered share are reported side by side |
-| 4 | Disasters: multi-region scenarios, mutual aid, closed roads, crew shift limits and rest | No region lends its last cover; crews never exceed limits; the report shows who helped whom and the cost to the lender, next to the baseline |
-| 5 | Synthetic country generator at national scale: regions, towns, roads, stations, vehicles and crews from a seed, with incident patterns by type, hour, day and season | Same seed gives an identical country; every zone is reachable; bad files list every error; the Erlang, optimiser and baseline results reproduce on generated countries |
-| 6 | Live engine and web UI: clock, map, stations, engines, incidents, triggered scenarios and replay | Playwright covers triggering a flood scenario and watching mutual aid arrive, with the baseline comparison on screen |
-| 7 | Scale: a country of 60 million people with about 1,500 stations, a 30-day disaster run, profiling and benchmarks | The large run finishes within a set budget; benchmarks fail the build on regression |
+| # | Session | Success | On screen |
+|---|---|---|---|
+| 1 | Deterministic event engine on the toy country: simulated clock, event queue with stated tie-breaking, seeded incident arrivals, a full event log | The same seed gives a byte-identical event log; changing the order events are inserted changes nothing; every tie-breaking rule has a test and a reason; time never goes backwards and every incident reaches an outcome | A **replay** screen: pick a seed and a day, step or play through the event log, with the vehicle board and coverage map following the simulated clock |
+| 2 | Nearest-engine dispatch and an independent rule checker that validates every dispatch from the event log without importing the engine | Every rule has a test that breaks it and is caught; for a single station, waits match Erlang C and losses match Erlang B within stated tolerances. This is the baseline for everything after | The incident screen **suggests the nearest engine** next to the manual choice; a **checker panel** on replay lists every rule a run broke, linked to the event |
+| 3 | Cover-preserving dispatch and move-up: send a slightly further engine when the nearest would leave an area uncovered; move idle engines to fill gaps | On the toy country, move-up matches an exact optimiser; against the baseline on the same seeds, response-time percentiles and covered share are reported side by side | The coverage screen shows **recommended moves** with cover before and after, and a commander can accept one; a **comparison** screen shows the policy beside the baseline |
+| 4 | Disasters: multi-region scenarios, mutual aid policy, closed roads, crew shift limits and rest | No region lends its last *cover* (not just its last engine); crews never exceed limits; the report shows who helped whom and the cost to the lender, next to the baseline | Trigger a **flood scenario** and watch aid requests flow through the existing approval screen, with the lender's cover shown before a decision |
+| 5 | Synthetic country generator at national scale: regions, towns, roads, stations, vehicles and crews from a seed, with incident patterns by type, hour, day and season | Same seed gives an identical country; every zone is reachable; bad files list every error; the Erlang, optimiser and baseline results reproduce on generated countries | An admin **generates a country** from a seed and sees its validation report and map before it is loaded |
+| 6 | Scale: a country of 60 million people with about 1,500 stations, a 30-day disaster run, profiling and benchmarks | The large run finishes within a set budget; benchmarks fail the build on regression | Run **progress** and the benchmark history on screen |
+
+Playwright journeys for each "On screen" column are part of that session's success test.
 
 ## Rules
 
@@ -38,4 +58,6 @@ has a test and a written reason.
 - The exact optimiser runs in a separate tool environment; `make check` never needs it.
 - All randomness comes from named, seeded streams. Every run replays exactly.
 - No learned or forecasting models. Incident rates come from the configuration.
-- The country, its places and its people are made up.
+- The browser hides what a role may not do; the server decides. Every new route gets a row in
+  the permission test, and the test fails if one is missing.
+- People, places and organisations are made up. Demo addresses use the `example` domain.
