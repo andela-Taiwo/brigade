@@ -1,0 +1,885 @@
+{
+  "name": "Toy country",
+  "travel": {
+    "turnout_min": 1.5,
+    "speed_kmh": 48
+  },
+  "regions": [
+    {
+      "code": "ARD",
+      "name": "Ardmoor"
+    },
+    {
+      "code": "KEL",
+      "name": "Kelling"
+    },
+    {
+      "code": "WRE",
+      "name": "Wrenfield"
+    }
+  ],
+  "zones": [
+    {
+      "code": "Z01",
+      "name": "Ashby Cross",
+      "region": "ARD",
+      "demand": 213,
+      "x_km": 3.1,
+      "y_km": 8.7
+    },
+    {
+      "code": "Z02",
+      "name": "Brackenford",
+      "region": "ARD",
+      "demand": 181,
+      "x_km": 12.3,
+      "y_km": 24.6
+    },
+    {
+      "code": "Z03",
+      "name": "Coldhythe",
+      "region": "ARD",
+      "demand": 105,
+      "x_km": 18.1,
+      "y_km": 6.2
+    },
+    {
+      "code": "Z04",
+      "name": "Dunmere",
+      "region": "ARD",
+      "demand": 106,
+      "x_km": 22.1,
+      "y_km": 10.1
+    },
+    {
+      "code": "Z05",
+      "name": "Elmshaw",
+      "region": "ARD",
+      "demand": 396,
+      "x_km": 14.8,
+      "y_km": 4.3
+    },
+    {
+      "code": "Z06",
+      "name": "Fennick",
+      "region": "ARD",
+      "demand": 281,
+      "x_km": 25.8,
+      "y_km": 2.3
+    },
+    {
+      "code": "Z07",
+      "name": "Gorsey Bank",
+      "region": "ARD",
+      "demand": 126,
+      "x_km": 23.6,
+      "y_km": 24.3
+    },
+    {
+      "code": "Z08",
+      "name": "Hollins",
+      "region": "ARD",
+      "demand": 39,
+      "x_km": 7.8,
+      "y_km": 24.3
+    },
+    {
+      "code": "Z09",
+      "name": "Ivyford",
+      "region": "ARD",
+      "demand": 311,
+      "x_km": 28.2,
+      "y_km": 4.3
+    },
+    {
+      "code": "Z10",
+      "name": "Jessop Row",
+      "region": "ARD",
+      "demand": 276,
+      "x_km": 4.9,
+      "y_km": 14.6
+    },
+    {
+      "code": "Z11",
+      "name": "Kestle",
+      "region": "ARD",
+      "demand": 210,
+      "x_km": 22.3,
+      "y_km": 13.1
+    },
+    {
+      "code": "Z12",
+      "name": "Larkmoor",
+      "region": "ARD",
+      "demand": 384,
+      "x_km": 6.3,
+      "y_km": 10.0
+    },
+    {
+      "code": "Z13",
+      "name": "Mossgate",
+      "region": "ARD",
+      "demand": 273,
+      "x_km": 15.9,
+      "y_km": 24.1
+    },
+    {
+      "code": "Z14",
+      "name": "Netherby",
+      "region": "ARD",
+      "demand": 332,
+      "x_km": 7.1,
+      "y_km": 24.1
+    },
+    {
+      "code": "Z15",
+      "name": "Oakhurst",
+      "region": "ARD",
+      "demand": 213,
+      "x_km": 24.6,
+      "y_km": 2.8
+    },
+    {
+      "code": "Z16",
+      "name": "Pellow",
+      "region": "ARD",
+      "demand": 162,
+      "x_km": 0.2,
+      "y_km": 28.7
+    },
+    {
+      "code": "Z17",
+      "name": "Quarry End",
+      "region": "ARD",
+      "demand": 267,
+      "x_km": 23.8,
+      "y_km": 11.9
+    },
+    {
+      "code": "Z18",
+      "name": "Redwater",
+      "region": "KEL",
+      "demand": 155,
+      "x_km": 52.3,
+      "y_km": 19.9
+    },
+    {
+      "code": "Z19",
+      "name": "Saltings",
+      "region": "KEL",
+      "demand": 201,
+      "x_km": 62.8,
+      "y_km": 12.8
+    },
+    {
+      "code": "Z20",
+      "name": "Thornbury Vale",
+      "region": "KEL",
+      "demand": 417,
+      "x_km": 58.5,
+      "y_km": 19.3
+    },
+    {
+      "code": "Z21",
+      "name": "Upper Kell",
+      "region": "KEL",
+      "demand": 308,
+      "x_km": 42.7,
+      "y_km": 9.0
+    },
+    {
+      "code": "Z22",
+      "name": "Vennel",
+      "region": "KEL",
+      "demand": 206,
+      "x_km": 61.4,
+      "y_km": 24.2
+    },
+    {
+      "code": "Z23",
+      "name": "Wickham Lea",
+      "region": "KEL",
+      "demand": 393,
+      "x_km": 47.6,
+      "y_km": 7.3
+    },
+    {
+      "code": "Z24",
+      "name": "Yarrow Mill",
+      "region": "KEL",
+      "demand": 318,
+      "x_km": 60.0,
+      "y_km": 28.5
+    },
+    {
+      "code": "Z25",
+      "name": "Alderwick",
+      "region": "KEL",
+      "demand": 44,
+      "x_km": 63.1,
+      "y_km": 15.6
+    },
+    {
+      "code": "Z26",
+      "name": "Birchley",
+      "region": "KEL",
+      "demand": 401,
+      "x_km": 63.4,
+      "y_km": 28.9
+    },
+    {
+      "code": "Z27",
+      "name": "Cobble Hill",
+      "region": "KEL",
+      "demand": 184,
+      "x_km": 51.9,
+      "y_km": 16.7
+    },
+    {
+      "code": "Z28",
+      "name": "Drayfield",
+      "region": "KEL",
+      "demand": 107,
+      "x_km": 49.8,
+      "y_km": 6.7
+    },
+    {
+      "code": "Z29",
+      "name": "Eastwold",
+      "region": "KEL",
+      "demand": 230,
+      "x_km": 66.8,
+      "y_km": 27.3
+    },
+    {
+      "code": "Z30",
+      "name": "Furzedown",
+      "region": "KEL",
+      "demand": 45,
+      "x_km": 53.1,
+      "y_km": 26.7
+    },
+    {
+      "code": "Z31",
+      "name": "Glebe End",
+      "region": "KEL",
+      "demand": 318,
+      "x_km": 50.7,
+      "y_km": 21.0
+    },
+    {
+      "code": "Z32",
+      "name": "Harrowfield",
+      "region": "KEL",
+      "demand": 297,
+      "x_km": 60.6,
+      "y_km": 2.4
+    },
+    {
+      "code": "Z33",
+      "name": "Inchmore",
+      "region": "KEL",
+      "demand": 34,
+      "x_km": 68.7,
+      "y_km": 17.3
+    },
+    {
+      "code": "Z34",
+      "name": "Juniper Hythe",
+      "region": "KEL",
+      "demand": 180,
+      "x_km": 59.2,
+      "y_km": 20.2
+    },
+    {
+      "code": "Z35",
+      "name": "Kirkby Moss",
+      "region": "WRE",
+      "demand": 358,
+      "x_km": 22.3,
+      "y_km": 39.1
+    },
+    {
+      "code": "Z36",
+      "name": "Lowther Green",
+      "region": "WRE",
+      "demand": 389,
+      "x_km": 39.3,
+      "y_km": 51.4
+    },
+    {
+      "code": "Z37",
+      "name": "Marbeck",
+      "region": "WRE",
+      "demand": 215,
+      "x_km": 26.4,
+      "y_km": 61.8
+    },
+    {
+      "code": "Z38",
+      "name": "Northcote",
+      "region": "WRE",
+      "demand": 38,
+      "x_km": 44.6,
+      "y_km": 38.4
+    },
+    {
+      "code": "Z39",
+      "name": "Ormsby",
+      "region": "WRE",
+      "demand": 43,
+      "x_km": 35.8,
+      "y_km": 44.8
+    },
+    {
+      "code": "Z40",
+      "name": "Pinfold",
+      "region": "WRE",
+      "demand": 28,
+      "x_km": 21.5,
+      "y_km": 60.6
+    },
+    {
+      "code": "Z41",
+      "name": "Quayside",
+      "region": "WRE",
+      "demand": 268,
+      "x_km": 44.8,
+      "y_km": 63.6
+    },
+    {
+      "code": "Z42",
+      "name": "Rookery",
+      "region": "WRE",
+      "demand": 256,
+      "x_km": 27.2,
+      "y_km": 35.4
+    },
+    {
+      "code": "Z43",
+      "name": "Sedgeley",
+      "region": "WRE",
+      "demand": 346,
+      "x_km": 42.4,
+      "y_km": 52.5
+    },
+    {
+      "code": "Z44",
+      "name": "Tanner's Hill",
+      "region": "WRE",
+      "demand": 61,
+      "x_km": 44.5,
+      "y_km": 57.8
+    },
+    {
+      "code": "Z45",
+      "name": "Underwood",
+      "region": "WRE",
+      "demand": 259,
+      "x_km": 38.0,
+      "y_km": 55.8
+    },
+    {
+      "code": "Z46",
+      "name": "Vale Cross",
+      "region": "WRE",
+      "demand": 219,
+      "x_km": 45.9,
+      "y_km": 43.5
+    },
+    {
+      "code": "Z47",
+      "name": "Westgarth",
+      "region": "WRE",
+      "demand": 31,
+      "x_km": 37.2,
+      "y_km": 51.3
+    },
+    {
+      "code": "Z48",
+      "name": "Yewdale",
+      "region": "WRE",
+      "demand": 419,
+      "x_km": 38.9,
+      "y_km": 49.8
+    },
+    {
+      "code": "Z49",
+      "name": "Ambry",
+      "region": "WRE",
+      "demand": 264,
+      "x_km": 46.7,
+      "y_km": 58.6
+    },
+    {
+      "code": "Z50",
+      "name": "Bellcote",
+      "region": "WRE",
+      "demand": 162,
+      "x_km": 48.6,
+      "y_km": 43.6
+    }
+  ],
+  "stations": [
+    {
+      "code": "S01",
+      "name": "Ardmoor Central",
+      "region": "ARD",
+      "x_km": 5.6,
+      "y_km": 5.0,
+      "vehicles": [
+        {
+          "callsign": "ARD01P1",
+          "type": "pump"
+        },
+        {
+          "callsign": "ARD01P2",
+          "type": "pump"
+        },
+        {
+          "callsign": "ARD01A1",
+          "type": "aerial"
+        },
+        {
+          "callsign": "ARD01R1",
+          "type": "rescue"
+        }
+      ],
+      "crews": [
+        {
+          "name": "Red Watch",
+          "size": 5,
+          "shift_start_hour": 8,
+          "shift_hours": 12
+        },
+        {
+          "name": "Blue Watch",
+          "size": 5,
+          "shift_start_hour": 20,
+          "shift_hours": 12
+        }
+      ]
+    },
+    {
+      "code": "S02",
+      "name": "Brackenford",
+      "region": "ARD",
+      "x_km": 26.5,
+      "y_km": 5.8,
+      "vehicles": [
+        {
+          "callsign": "ARD02P1",
+          "type": "pump"
+        },
+        {
+          "callsign": "ARD02P2",
+          "type": "pump"
+        }
+      ],
+      "crews": [
+        {
+          "name": "Red Watch",
+          "size": 4,
+          "shift_start_hour": 8,
+          "shift_hours": 12
+        },
+        {
+          "name": "Blue Watch",
+          "size": 4,
+          "shift_start_hour": 20,
+          "shift_hours": 12
+        }
+      ]
+    },
+    {
+      "code": "S03",
+      "name": "Dunmere",
+      "region": "ARD",
+      "x_km": 5.9,
+      "y_km": 23.4,
+      "vehicles": [
+        {
+          "callsign": "ARD03P1",
+          "type": "pump"
+        },
+        {
+          "callsign": "ARD03W1",
+          "type": "water_carrier"
+        }
+      ],
+      "crews": [
+        {
+          "name": "Red Watch",
+          "size": 4,
+          "shift_start_hour": 8,
+          "shift_hours": 12
+        },
+        {
+          "name": "Blue Watch",
+          "size": 4,
+          "shift_start_hour": 20,
+          "shift_hours": 12
+        }
+      ]
+    },
+    {
+      "code": "S04",
+      "name": "Larkmoor",
+      "region": "ARD",
+      "x_km": 26.6,
+      "y_km": 25.8,
+      "vehicles": [
+        {
+          "callsign": "ARD04P1",
+          "type": "pump"
+        },
+        {
+          "callsign": "ARD04P2",
+          "type": "pump"
+        }
+      ],
+      "crews": [
+        {
+          "name": "Red Watch",
+          "size": 4,
+          "shift_start_hour": 8,
+          "shift_hours": 12
+        },
+        {
+          "name": "Blue Watch",
+          "size": 4,
+          "shift_start_hour": 20,
+          "shift_hours": 12
+        }
+      ]
+    },
+    {
+      "code": "S05",
+      "name": "Kelling Central",
+      "region": "KEL",
+      "x_km": 45.4,
+      "y_km": 3.5,
+      "vehicles": [
+        {
+          "callsign": "KEL05P1",
+          "type": "pump"
+        },
+        {
+          "callsign": "KEL05P2",
+          "type": "pump"
+        },
+        {
+          "callsign": "KEL05A1",
+          "type": "aerial"
+        },
+        {
+          "callsign": "KEL05R1",
+          "type": "rescue"
+        }
+      ],
+      "crews": [
+        {
+          "name": "Red Watch",
+          "size": 5,
+          "shift_start_hour": 8,
+          "shift_hours": 12
+        },
+        {
+          "name": "Blue Watch",
+          "size": 5,
+          "shift_start_hour": 20,
+          "shift_hours": 12
+        }
+      ]
+    },
+    {
+      "code": "S06",
+      "name": "Saltings",
+      "region": "KEL",
+      "x_km": 63.6,
+      "y_km": 5.5,
+      "vehicles": [
+        {
+          "callsign": "KEL06P1",
+          "type": "pump"
+        },
+        {
+          "callsign": "KEL06P2",
+          "type": "pump"
+        }
+      ],
+      "crews": [
+        {
+          "name": "Red Watch",
+          "size": 4,
+          "shift_start_hour": 8,
+          "shift_hours": 12
+        },
+        {
+          "name": "Blue Watch",
+          "size": 4,
+          "shift_start_hour": 20,
+          "shift_hours": 12
+        }
+      ]
+    },
+    {
+      "code": "S07",
+      "name": "Eastwold",
+      "region": "KEL",
+      "x_km": 45.6,
+      "y_km": 25.4,
+      "vehicles": [
+        {
+          "callsign": "KEL07P1",
+          "type": "pump"
+        },
+        {
+          "callsign": "KEL07W1",
+          "type": "water_carrier"
+        }
+      ],
+      "crews": [
+        {
+          "name": "Red Watch",
+          "size": 4,
+          "shift_start_hour": 8,
+          "shift_hours": 12
+        },
+        {
+          "name": "Blue Watch",
+          "size": 4,
+          "shift_start_hour": 20,
+          "shift_hours": 12
+        }
+      ]
+    },
+    {
+      "code": "S08",
+      "name": "Harrowfield",
+      "region": "KEL",
+      "x_km": 63.3,
+      "y_km": 25.3,
+      "vehicles": [
+        {
+          "callsign": "KEL08P1",
+          "type": "pump"
+        },
+        {
+          "callsign": "KEL08P2",
+          "type": "pump"
+        }
+      ],
+      "crews": [
+        {
+          "name": "Red Watch",
+          "size": 4,
+          "shift_start_hour": 8,
+          "shift_hours": 12
+        },
+        {
+          "name": "Blue Watch",
+          "size": 4,
+          "shift_start_hour": 20,
+          "shift_hours": 12
+        }
+      ]
+    },
+    {
+      "code": "S09",
+      "name": "Wrenfield Central",
+      "region": "WRE",
+      "x_km": 26.5,
+      "y_km": 40.5,
+      "vehicles": [
+        {
+          "callsign": "WRE09P1",
+          "type": "pump"
+        },
+        {
+          "callsign": "WRE09P2",
+          "type": "pump"
+        },
+        {
+          "callsign": "WRE09A1",
+          "type": "aerial"
+        },
+        {
+          "callsign": "WRE09R1",
+          "type": "rescue"
+        }
+      ],
+      "crews": [
+        {
+          "name": "Red Watch",
+          "size": 5,
+          "shift_start_hour": 8,
+          "shift_hours": 12
+        },
+        {
+          "name": "Blue Watch",
+          "size": 5,
+          "shift_start_hour": 20,
+          "shift_hours": 12
+        }
+      ]
+    },
+    {
+      "code": "S10",
+      "name": "Marbeck",
+      "region": "WRE",
+      "x_km": 46.7,
+      "y_km": 39.9,
+      "vehicles": [
+        {
+          "callsign": "WRE10P1",
+          "type": "pump"
+        },
+        {
+          "callsign": "WRE10P2",
+          "type": "pump"
+        }
+      ],
+      "crews": [
+        {
+          "name": "Red Watch",
+          "size": 4,
+          "shift_start_hour": 8,
+          "shift_hours": 12
+        },
+        {
+          "name": "Blue Watch",
+          "size": 4,
+          "shift_start_hour": 20,
+          "shift_hours": 12
+        }
+      ]
+    },
+    {
+      "code": "S11",
+      "name": "Ormsby",
+      "region": "WRE",
+      "x_km": 24.5,
+      "y_km": 61.2,
+      "vehicles": [
+        {
+          "callsign": "WRE11P1",
+          "type": "pump"
+        },
+        {
+          "callsign": "WRE11W1",
+          "type": "water_carrier"
+        }
+      ],
+      "crews": [
+        {
+          "name": "Red Watch",
+          "size": 4,
+          "shift_start_hour": 8,
+          "shift_hours": 12
+        },
+        {
+          "name": "Blue Watch",
+          "size": 4,
+          "shift_start_hour": 20,
+          "shift_hours": 12
+        }
+      ]
+    },
+    {
+      "code": "S12",
+      "name": "Westgarth",
+      "region": "WRE",
+      "x_km": 46.2,
+      "y_km": 59.2,
+      "vehicles": [
+        {
+          "callsign": "WRE12P1",
+          "type": "pump"
+        },
+        {
+          "callsign": "WRE12P2",
+          "type": "pump"
+        }
+      ],
+      "crews": [
+        {
+          "name": "Red Watch",
+          "size": 4,
+          "shift_start_hour": 8,
+          "shift_hours": 12
+        },
+        {
+          "name": "Blue Watch",
+          "size": 4,
+          "shift_start_hour": 20,
+          "shift_hours": 12
+        }
+      ]
+    }
+  ],
+  "call_types": [
+    {
+      "code": "DWELL",
+      "name": "Dwelling fire",
+      "priority": 1,
+      "required": [
+        "pump",
+        "pump"
+      ]
+    },
+    {
+      "code": "HIGHRISE",
+      "name": "High-rise fire",
+      "priority": 1,
+      "required": [
+        "pump",
+        "pump",
+        "aerial"
+      ]
+    },
+    {
+      "code": "RTC",
+      "name": "Road traffic collision",
+      "priority": 1,
+      "required": [
+        "pump",
+        "rescue"
+      ]
+    },
+    {
+      "code": "FLOOD",
+      "name": "Flooding",
+      "priority": 2,
+      "required": [
+        "pump",
+        "rescue"
+      ]
+    },
+    {
+      "code": "GRASS",
+      "name": "Grass or heath fire",
+      "priority": 2,
+      "required": [
+        "pump",
+        "water_carrier"
+      ]
+    },
+    {
+      "code": "BIN",
+      "name": "Refuse fire",
+      "priority": 4,
+      "required": [
+        "pump"
+      ]
+    },
+    {
+      "code": "ALARM",
+      "name": "Automatic fire alarm",
+      "priority": 3,
+      "required": [
+        "pump"
+      ]
+    }
+  ]
+}
