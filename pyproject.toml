@@ -6,11 +6,18 @@ readme = "README.md"
 requires-python = ">=3.12"
 license = { text = "MIT" }
 dependencies = [
+    "alembic==1.20.1",
+    "argon2-cffi==25.1.0",
+    "fastapi==0.167.0",
     "numpy==2.5.5",
+    "pydantic-settings==2.16.4",
+    "sqlalchemy==2.1.10",
+    "uvicorn[standard]==0.56.0",
 ]
 
 [dependency-groups]
 dev = [
+    "httpx==0.29.0",
     "hypothesis==6.170.17",
     "mypy==2.4.1",
     "pytest==9.2.0",
@@ -39,3 +46,7 @@ files = ["src", "tests"]
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 addopts = "-q --strict-markers"
+filterwarnings = [
+    # starlette asks for httpx2; the test client works on httpx and this is not our code
+    "ignore:Using `httpx` with `starlette.testclient`",
+]

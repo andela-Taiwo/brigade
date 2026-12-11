@@ -17,3 +17,11 @@ build/
 node_modules/
 *.tsbuildinfo
 vite.config.ts.timestamp-*
+
+# local database
+*.db
+*.db-journal
+web/dist/
+web/coverage/
+web/test-results/
+web/playwright-report/
